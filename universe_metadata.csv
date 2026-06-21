@@ -1,0 +1,248 @@
+ticker,adv,sector,exchange,eligible_for_screen,drop_reason,in_final_panel
+NVDA,20704267085.983276,Technology,NMS,True,,True
+AAPL,9684557300.0,Technology,NMS,True,,True
+MSFT,8208533249.21875,Technology,NMS,True,,True
+AMZN,6872839083.137512,Consumer Cyclical,NMS,True,,True
+AMD,6631773181.809998,Technology,NMS,True,,True
+GOOGL,3548419941.2231445,Communication Services,NMS,True,,True
+AVGO,2258533870.124817,Technology,NMS,True,,True
+NFLX,1988395049.4689941,Communication Services,NMS,True,,True
+INTC,1431530258.1588745,Technology,NMS,True,,True
+COST,1024652164.5996094,Consumer Defensive,NMS,True,,True
+QCOM,933496699.8306274,Technology,NMS,True,,True
+MU,897866850.0,Technology,NMS,True,,True
+CSCO,871505397.5582123,Technology,NMS,True,,True
+ISRG,509326612.85705566,Healthcare,NMS,True,,True
+MDB,445974010.42785645,Technology,NGM,True,,True
+MDLZ,435788065.46936035,Consumer Defensive,NMS,True,,True
+AAL,417176845.2009201,Industrials,NMS,True,,True
+VRTX,406295577.6824951,Healthcare,NMS,True,,True
+MAR,326828580.2825928,Consumer Cyclical,NMS,True,,True
+SOFI,295083867.9804325,Financial Services,NMS,True,,True
+TTD,294689780.1979065,Communication Services,NGM,True,,True
+ILMN,243081238.92312622,Healthcare,NMS,True,,True
+KDP,233375356.87522888,Consumer Defensive,NMS,True,,True
+EBAY,221697320.55473328,Consumer Cyclical,NMS,True,,True
+ALGN,216639862.56103516,Healthcare,NMS,True,,True
+DPZ,209082889.7705078,Consumer Cyclical,NMS,True,,True
+FAST,188661878.95507812,Industrials,NMS,True,,True
+LCID,144237563.67347717,Consumer Cyclical,NMS,True,,True
+CROX,139611620.37277222,Consumer Cyclical,NMS,True,,True
+TCOM,135160700.69198608,Consumer Cyclical,NMS,True,,True
+Z,134708268.09310913,Communication Services,NMS,True,,True
+WTW,124396338.61083984,Financial Services,NMS,True,,True
+SAIA,122478043.359375,Industrials,NMS,True,,True
+CPB,104254586.30905151,Consumer Defensive,NMS,True,,True
+ALNY,100260608.35876465,Healthcare,NMS,True,,True
+FCNCA,90240500.0,Financial Services,NMS,True,,True
+AXON,89671070.98388672,Industrials,NMS,True,,True
+CLSK,87323441.05415344,Financial Services,NCM,True,,True
+RGEN,85505853.85894775,Healthcare,NMS,True,,True
+FUTU,84420699.43580627,Financial Services,NGM,True,,True
+VTRS,83256156.94618225,Healthcare,NMS,True,,True
+MKTX,83070951.18713379,Financial Services,NMS,True,,True
+BILI,67282655.27496338,Communication Services,NMS,True,,True
+LBRDK,61441855.694252014,Communication Services,NMS,True,,True
+MIDD,52778121.1730957,Industrials,NMS,True,,True
+SYM,43339536.35101318,Industrials,NGM,True,,True
+HELE,27594700.0,Consumer Defensive,NMS,True,,True
+ODD,19578460.424995422,Consumer Defensive,NGM,True,,True
+ASML,642026071.6308594,Technology,NMS,False,adr_caveat,False
+LIN,548881143.9971924,Basic Materials,NMS,True,,False
+CDNS,334503278.1463623,Technology,NMS,True,,False
+ETSY,240825294.01550293,Consumer Cyclical,NYQ,False,not_nasdaq(NYQ),False
+CTSH,209266669.88220215,Technology,NMS,True,,False
+PAYX,191991740.40985107,Technology,NMS,True,,False
+SBAC,179667296.27685547,Real Estate,NMS,True,,False
+APA,152598328.82843018,Energy,NMS,True,,False
+STLD,130900725.61798096,Basic Materials,NMS,True,,False
+EXE,125800446.97875977,Energy,NMS,True,,False
+PTC,107615653.2409668,Technology,NMS,True,,False
+CHKP,105330077.26287842,Technology,NMS,True,,False
+LNT,79135189.270401,Utilities,NMS,True,,False
+MANH,73488142.97180176,Technology,NMS,True,,False
+FFIV,72885699.41711426,Technology,NMS,True,,False
+JKHY,69985643.6706543,Technology,NMS,True,,False
+CINF,65753950.6652832,Financial Services,NMS,True,,False
+GEN,65545812.15133667,Technology,NMS,True,,False
+JAZZ,65337182.82775879,Healthcare,NMS,True,,False
+GLPI,65298681.43386841,Real Estate,NMS,True,,False
+NTRA,61426200.0,Healthcare,NMS,True,,False
+GRAB,59203970.110845566,Technology,NMS,True,,False
+MDGL,58643430.656433105,Healthcare,NMS,True,,False
+OPEN,58337695.675730705,Real Estate,NMS,True,,False
+MEDP,58141250.0,Healthcare,NMS,True,,False
+ARCC,55753996.58317566,Financial Services,NMS,True,,False
+EWBC,54897557.64923096,Financial Services,NMS,True,,False
+QLYS,51597000.0,Technology,NMS,True,,False
+SHLS,49673750.0,Technology,NGM,True,,False
+PAA,49526961.37237549,Energy,NMS,True,,False
+ROIV,46945227.48270035,Healthcare,NMS,True,,False
+AXSM,46229447.25036621,Healthcare,NGM,True,,False
+NXST,44372363.11340332,Communication Services,NMS,True,,False
+BSY,42601829.8664093,Technology,NMS,True,,False
+OLED,41810452.89916992,Technology,NMS,True,,False
+HQY,41052941.64276123,Healthcare,NMS,True,,False
+TRI,40878703.33557129,Industrials,NMS,True,,False
+CGNX,39984995.24307251,Technology,NMS,True,,False
+CBRL,39260130.781555176,Consumer Cyclical,NMS,True,,False
+WWD,38224429.65698242,Industrials,NMS,True,,False
+MORN,37875200.82092285,Financial Services,NMS,True,,False
+ACAD,36017751.13887787,Healthcare,NMS,True,,False
+RPD,35054475.0,Technology,NGM,True,,False
+COLB,33964768.84269714,Financial Services,NMS,True,,False
+ACHC,33358495.614624023,Healthcare,NMS,True,,False
+TNDM,31084153.599739075,Healthcare,NGM,True,,False
+FOX,31055735.438919067,Communication Services,NMS,True,,False
+FTRE,30639492.248153687,Healthcare,NMS,True,,False
+CNXC,30335601.104736328,Technology,NMS,True,,False
+IRDM,30220526.567077637,Communication Services,NMS,True,,False
+FLYW,30143371.3722229,Technology,NMS,True,,False
+FOLD,29948576.266098022,Healthcare,NGM,True,,False
+AEHR,29882735.083007812,Technology,NCM,True,,False
+HUT,29829033.514881134,Financial Services,NMS,True,,False
+BLMN,29700428.638458252,Consumer Cyclical,NMS,True,,False
+ERIE,29177368.383789062,Financial Services,NMS,True,,False
+SBRA,28228076.5209198,Real Estate,NMS,True,,False
+ONB,27196361.220932007,Financial Services,NMS,True,,False
+BTSG,26748922.362327576,Healthcare,NMS,True,,False
+RARE,26728326.28440857,Healthcare,NMS,True,,False
+BEAM,26599220.68862915,Healthcare,NMS,True,,False
+IDCC,25598767.670440674,Technology,NMS,True,,False
+SMTC,25396415.23246765,Technology,NMS,True,,False
+NEOG,25346860.640335083,Healthcare,NMS,True,,False
+EXLS,24770934.34944153,Technology,NMS,True,,False
+PTCT,23973055.517959595,Healthcare,NMS,True,,False
+ICUI,23920752.83203125,Healthcare,NMS,True,,False
+SDGR,22922982.872390747,Healthcare,NMS,True,,False
+TSEM,22895819.81277466,Technology,NMS,False,adr_caveat,False
+AVAV,21851055.72052002,Industrials,NMS,True,,False
+PECO,21120933.279418945,Real Estate,NMS,True,,False
+AEIS,20960694.401550293,Industrials,NMS,True,,False
+SOUN,20915204.77461815,Technology,NGM,True,,False
+MMYT,20761200.0,Consumer Cyclical,NMS,True,,False
+UBSI,19889700.90866089,Financial Services,NMS,True,,False
+FOXF,19437725.0,Consumer Cyclical,NMS,True,,False
+ACLX,19289160.967845917,Healthcare,NMS,True,,False
+EYE,19214138.273620605,Consumer Cyclical,NMS,True,,False
+LGIH,19110400.390625,Consumer Cyclical,NMS,True,,False
+CORT,18781600.57067871,Healthcare,NCM,True,,False
+EXPO,18620348.066711426,Industrials,NMS,True,,False
+APLD,18396672.100830078,Technology,NMS,True,,False
+AMLX,18323105.66253662,Healthcare,NMS,True,,False
+TRUP,18129605.18875122,Financial Services,NGM,True,,False
+CARG,17450879.180908203,Consumer Cyclical,NMS,True,,False
+CVLT,17375811.18774414,Technology,NMS,True,,False
+WULF,16258270.534658432,Financial Services,NCM,True,,False
+CLDX,15939220.08895874,Healthcare,NCM,True,,False
+IMCR,15869850.0,Healthcare,NMS,True,,False
+GSHD,15580169.393920898,Financial Services,NMS,True,,False
+SKYW,15386959.533691406,Industrials,NMS,True,,False
+VICR,15314151.742553711,Technology,NMS,True,,False
+FORM,15209693.68095398,Technology,NMS,True,,False
+INTA,14950512.06741333,Technology,NMS,True,,False
+DRVN,14894974.300861359,Consumer Cyclical,NMS,True,,False
+IPAR,14833924.618530273,Consumer Defensive,NMS,True,,False
+PCRX,14590081.512451172,Healthcare,NMS,True,,False
+MYRG,14161959.405517578,Industrials,NMS,True,,False
+NVMI,13900640.380859375,Technology,NMS,False,adr_caveat,False
+VCYT,13530504.233551025,Healthcare,NGM,True,,False
+RDNT,13519968.374633789,Healthcare,NGM,True,,False
+NEO,13171072.219085693,Healthcare,NCM,True,,False
+FFIN,13135439.781188965,Financial Services,NMS,True,,False
+VRDN,12993343.688964844,Healthcare,NCM,True,,False
+FELE,12986280.632781982,Industrials,NMS,True,,False
+ALRM,12518813.85345459,Technology,NMS,True,,False
+BTBT,12439807.721948624,Financial Services,NCM,True,,False
+VECO,12399254.441070557,Technology,NMS,True,,False
+PEGA,12360960.40649414,Technology,NMS,True,,False
+PAYO,12164591.3646698,Technology,NGM,True,,False
+CSGS,11740619.113769531,Technology,NGM,True,,False
+UPBD,11406258.641052246,Technology,NMS,True,,False
+ROAD,11240514.52331543,Industrials,NMS,True,,False
+ICFI,11172400.0,Industrials,NMS,True,,False
+NTCT,11152815.5128479,Technology,NMS,True,,False
+CATY,10930680.42602539,Financial Services,NMS,True,,False
+TVTX,10898006.098747253,Healthcare,NGM,True,,False
+JJSF,10732560.415649414,Consumer Defensive,NMS,True,,False
+AGYS,10666380.178070068,Technology,NMS,True,,False
+PLXS,10236617.755126953,Technology,NMS,True,,False
+EH,10157770.357131958,Industrials,NGM,True,,False
+MEOH,10068912.322998047,Basic Materials,NMS,True,,False
+CENX,10004279.91104126,Basic Materials,NMS,True,,False
+BJRI,9950444.786453247,Consumer Cyclical,NMS,True,,False
+SUPN,9931263.215637207,Healthcare,NGM,True,,False
+OSIS,9922464.750671387,Technology,NMS,True,,False
+DRS,9596829.34627533,Industrials,NMS,True,,False
+PATK,9492394.110488892,Consumer Cyclical,NMS,True,,False
+MGRC,8896214.086151123,Industrials,NMS,True,,False
+WAFD,8873071.955108643,Financial Services,NMS,True,,False
+IBOC,8644610.11505127,Financial Services,NMS,True,,False
+GBDC,8588359.78012085,Financial Services,NMS,True,,False
+SFNC,8362925.856781006,Financial Services,NMS,True,,False
+GDS,8326724.292755127,Technology,NGM,True,,False
+BWIN,8215694.877815247,Financial Services,NMS,True,,False
+GCT,8174935.972976685,Technology,NGM,True,,False
+ASTS,7841730.191755295,Technology,NMS,True,,False
+BATRK,7493192.185211182,Communication Services,NMS,True,,False
+CDNA,7434791.898345947,Healthcare,NGM,True,,False
+CMPR,7342181.221008301,Industrials,NMS,True,,False
+PLUS,7156057.7072143555,Technology,NMS,True,,False
+VERA,7059403.343963623,Healthcare,NGM,True,,False
+SNCY,7035516.3037490845,Industrials,NGM,True,,False
+ADUS,6906767.953491211,Healthcare,NMS,True,,False
+ADMA,6729337.776994705,Healthcare,NGM,True,,False
+FIZZ,6636976.760482788,Consumer Defensive,NMS,True,,False
+PLMR,6546708.114624023,Financial Services,NMS,True,,False
+GOGO,6510503.942108154,Communication Services,NMS,True,,False
+SRRK,6496059.934616089,Healthcare,NMS,True,,False
+GTX,6460433.93497467,Consumer Cyclical,NMS,True,,False
+ECPG,6329728.773498535,Financial Services,NMS,True,,False
+LGND,6075919.286346436,Healthcare,NGM,True,,False
+LMB,5799652.781295776,Industrials,NCM,True,,False
+NEXT,5120934.844255447,Energy,NCM,True,,False
+LLYVA,5086189.368629456,Communication Services,NMS,True,,False
+TNGX,4993799.773216248,Healthcare,NGM,True,,False
+TOWN,4990994.9323654175,Financial Services,NMS,True,,False
+VNET,4171280.0756692886,Technology,NMS,True,,False
+WSBC,4093934.035682678,Financial Services,NMS,True,,False
+FA,3878099.946975708,Industrials,NMS,True,,False
+AIRR,3770502.1270751953,UNKNOWN,NGM,False,no_sector,False
+VSEC,3625784.9098205566,Industrials,NMS,True,,False
+ALHC,3584100.0,Healthcare,NMS,True,,False
+OCUL,3168393.9907312393,Healthcare,NGM,True,,False
+BUSE,2935790.0981903076,Financial Services,NMS,True,,False
+ORIC,2771271.8894958496,Healthcare,NMS,True,,False
+CRAI,2457216.0667419434,Industrials,NMS,True,,False
+TILE,2307195.0994491577,Consumer Cyclical,NMS,True,,False
+HIFS,2275276.0681152344,Financial Services,NGM,True,,False
+SKYT,1983351.9393920898,Technology,NCM,True,,False
+LUNR,1510370.9592819214,Industrials,NGM,True,,False
+PAHC,1488981.9805145264,Healthcare,NGM,True,,False
+MLYS,1342319.974899292,Healthcare,NMS,True,,False
+INTR,1179794.0174102783,Financial Services,NMS,True,,False
+VSTM,870320.0035095215,Healthcare,NCM,True,,False
+ROOT,810816.0125732422,Financial Services,NMS,True,,False
+SYRE,800850.0108718872,Healthcare,NMS,True,,False
+NKTR,774170.981426239,Healthcare,NCM,True,,False
+CNTA,747831.0079574585,Healthcare,NMS,True,,False
+AEVA,691722.5,Technology,NMS,True,,False
+NAMS,676125.0,Healthcare,NGM,True,,False
+ARQQ,411556.80584716797,Technology,NCM,True,,False
+LTBR,255307.99486637115,Industrials,NCM,True,,False
+DNTH,232046.99392318726,Healthcare,NCM,True,,False
+LENZ,227359.9967956543,Healthcare,NMS,True,,False
+DAVE,111517.0003414154,Technology,NGM,True,,False
+CRML,11029.999732971191,Basic Materials,NGM,True,,False
+SBET,9120.00036239624,Financial Services,NCM,True,,False
+RZLV,2150.0,Technology,NGM,True,,False
+QMMM,,Communication Services,NCM,False,no_adv,False
+HOLX,,UNKNOWN,,False,no_adv,False
+MRX,,Financial Services,NMS,False,no_adv,False
+AKRO,,UNKNOWN,,False,no_adv,False
+ODP,,UNKNOWN,,False,no_adv,False
+SPNS,,UNKNOWN,,False,no_adv,False
+VMEO,,UNKNOWN,,False,no_adv,False
+HOND,,UNKNOWN,,False,no_adv,False
+TEM,,Healthcare,NMS,False,no_adv,False
+SERV,,Industrials,NCM,False,no_adv,False

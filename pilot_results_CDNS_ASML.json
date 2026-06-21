@@ -1,0 +1,98 @@
+[
+  {
+    "dir": "ASML->CDNS",
+    "tau": 1,
+    "R2_own": 0.00201,
+    "dR2_naive": 0.00096,
+    "dR2_lead|sector": 0.00028,
+    "verdict": "PROCEED"
+  },
+  {
+    "dir": "ASML->CDNS",
+    "tau": 2,
+    "R2_own": 0.00143,
+    "dR2_naive": 0.00119,
+    "dR2_lead|sector": 0.0004,
+    "verdict": "PROCEED"
+  },
+  {
+    "dir": "ASML->CDNS",
+    "tau": 3,
+    "R2_own": 0.00046,
+    "dR2_naive": 0.00082,
+    "dR2_lead|sector": 0.0003,
+    "verdict": "PROCEED"
+  },
+  {
+    "dir": "ASML->CDNS",
+    "tau": 4,
+    "R2_own": 0.00035,
+    "dR2_naive": 0.00059,
+    "dR2_lead|sector": 0.00021,
+    "verdict": "PROCEED"
+  },
+  {
+    "dir": "ASML->CDNS",
+    "tau": 5,
+    "R2_own": 0.00047,
+    "dR2_naive": 0.00061,
+    "dR2_lead|sector": 0.00023,
+    "verdict": "PROCEED"
+  },
+  {
+    "dir": "ASML->CDNS",
+    "tau": 10,
+    "R2_own": 0.00105,
+    "dR2_naive": 0.00031,
+    "dR2_lead|sector": 0.00012,
+    "verdict": "PROCEED"
+  },
+  {
+    "dir": "CDNS->ASML",
+    "tau": 1,
+    "R2_own": 0.00156,
+    "dR2_naive": 0.00042,
+    "dR2_lead|sector": 6e-05,
+    "verdict": "PROCEED"
+  },
+  {
+    "dir": "CDNS->ASML",
+    "tau": 2,
+    "R2_own": 0.0018,
+    "dR2_naive": 0.00021,
+    "dR2_lead|sector": -6e-05,
+    "verdict": "kill"
+  },
+  {
+    "dir": "CDNS->ASML",
+    "tau": 3,
+    "R2_own": 0.00147,
+    "dR2_naive": -1e-05,
+    "dR2_lead|sector": -0.00013,
+    "verdict": "kill"
+  },
+  {
+    "dir": "CDNS->ASML",
+    "tau": 4,
+    "R2_own": 0.00154,
+    "dR2_naive": 5e-05,
+    "dR2_lead|sector": -9e-05,
+    "verdict": "kill"
+  },
+  {
+    "dir": "CDNS->ASML",
+    "tau": 5,
+    "R2_own": 0.0017,
+    "dR2_naive": 9e-05,
+    "dR2_lead|sector": -6e-05,
+    "verdict": "kill"
+  },
+  {
+    "dir": "CDNS->ASML",
+    "tau": 10,
+    "R2_own": 0.00118,
+    "dR2_naive": 0.00018,
+    "dR2_lead|sector": 3e-05,
+    "verdict": "PROCEED"
+  }
+]

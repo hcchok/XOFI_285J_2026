@@ -1,0 +1,151 @@
+{
+  "panel": [
+    "NVDA",
+    "AAPL",
+    "MSFT",
+    "AMZN",
+    "AMD",
+    "LRCX",
+    "GOOGL",
+    "TSM",
+    "ASML",
+    "CDNS",
+    "NFLX",
+    "INTC",
+    "COST",
+    "ISRG",
+    "MDB",
+    "MDLZ",
+    "AAL",
+    "VRTX",
+    "MAR",
+    "SOFI",
+    "TTD",
+    "ILMN",
+    "KDP",
+    "EBAY",
+    "ALGN",
+    "DPZ",
+    "FAST",
+    "LCID",
+    "CROX",
+    "TCOM",
+    "Z",
+    "WTW",
+    "SAIA",
+    "CPB",
+    "ALNY",
+    "FCNCA",
+    "AXON",
+    "CLSK",
+    "RGEN",
+    "FUTU",
+    "VTRS",
+    "MKTX",
+    "BILI",
+    "LBRDK",
+    "MIDD",
+    "SYM",
+    "HELE",
+    "ODD"
+  ],
+  "n_panel": 48,
+  "per_sector": {
+    "Technology": [
+      "NVDA",
+      "AAPL",
+      "MSFT",
+      "AMD",
+      "INTC",
+      "MDB",
+      "TSM",
+      "ASML",
+      "CDNS",
+      "LRCX"
+    ],
+    "Healthcare": [
+      "ISRG",
+      "VRTX",
+      "ILMN",
+      "ALGN",
+      "ALNY",
+      "RGEN",
+      "VTRS"
+    ],
+    "Financial Services": [
+      "SOFI",
+      "WTW",
+      "FCNCA",
+      "CLSK",
+      "FUTU",
+      "MKTX"
+    ],
+    "Industrials": [
+      "AAL",
+      "FAST",
+      "SAIA",
+      "AXON",
+      "MIDD",
+      "SYM"
+    ],
+    "Consumer Cyclical": [
+      "AMZN",
+      "MAR",
+      "EBAY",
+      "DPZ",
+      "LCID",
+      "CROX",
+      "TCOM"
+    ],
+    "Communication Services": [
+      "GOOGL",
+      "NFLX",
+      "TTD",
+      "Z",
+      "BILI",
+      "LBRDK"
+    ],
+    "Consumer Defensive": [
+      "COST",
+      "MDLZ",
+      "KDP",
+      "CPB",
+      "HELE",
+      "ODD"
+    ]
+  },
+  "sectors_kept": [
+    "Technology",
+    "Healthcare",
+    "Financial Services",
+    "Industrials",
+    "Consumer Cyclical",
+    "Communication Services",
+    "Consumer Defensive"
+  ],
+  "thin_sectors_dropped": {
+    "Real Estate": [
+      "SBRA",
+      "PECO",
+      "OPEN",
+      "SBAC",
+      "GLPI"
+    ],
+    "Energy": [
+      "PAA",
+      "EXE",
+      "APA",
+      "NEXT"
+    ],
+    "Basic Materials": [
+      "LIN",
+      "CRML",
+      "CENX",
+      "STLD",
+      "MEOH"
+    ],
+    "Utilities": [
+      "LNT"
+    ]
+  }
+}
